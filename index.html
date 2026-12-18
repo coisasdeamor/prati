@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Uma pequena surpresa para Ruihana Ferreira, preparada por Isaac Gunza.">
+<meta name="theme-color" content="#080d25">
+<title>Para Ruihana ✦</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Great+Vibes&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#060a1f;--bg2:#101a45;--bg3:#2a2a6b;--lilac:#b9a8ff;--sky:#8fb8ff;--text:#eaeaff;--soft:#b8bde0;--glass:rgba(255,255,255,.07)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;font-weight:300;color:var(--text);background:linear-gradient(180deg,var(--bg1) 0%,var(--bg2) 45%,var(--bg3) 75%,#3a2f7d 100%);background-attachment:fixed;overflow-x:hidden;line-height:1.7}
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none}
+.moon{position:fixed;top:5vh;right:7vw;width:clamp(60px,9vw,110px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fffdf0,#e6e3ff 60%,#b9b4f0);box-shadow:0 0 40px 10px rgba(185,168,255,.35),0 0 120px 40px rgba(143,184,255,.18);z-index:0;animation:glow 6s ease-in-out infinite alternate}
+@keyframes glow{to{box-shadow:0 0 60px 16px rgba(185,168,255,.5),0 0 150px 60px rgba(143,184,255,.25)}}
+.cloud{position:fixed;z-index:0;pointer-events:none;width:320px;height:90px;border-radius:100px;background:rgba(190,200,255,.07);filter:blur(22px);animation:drift linear infinite}
+.cloud.c1{top:22vh;animation-duration:90s}.cloud.c2{top:55vh;animation-duration:130s;animation-delay:-50s;width:420px}.cloud.c3{top:80vh;animation-duration:110s;animation-delay:-20s}
+@keyframes drift{from{transform:translateX(-450px)}to{transform:translateX(110vw)}}
+main,section{position:relative;z-index:1}
+section{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 24px}
+.eyebrow{letter-spacing:.35em;font-size:.72rem;color:var(--lilac);text-transform:uppercase;margin-bottom:18px}
+.para{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.5rem;color:var(--soft)}
+h1{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(3.4rem,13vw,7.5rem);line-height:1.05;background:linear-gradient(120deg,#fff,var(--sky),var(--lilac));-webkit-background-clip:text;background-clip:text;color:transparent;margin:6px 0 14px;text-shadow:0 0 40px rgba(185,168,255,.25)}
+h2{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(1.9rem,5.5vw,3.1rem);line-height:1.2;max-width:760px;margin-bottom:22px}
+h2 em{font-style:italic;color:var(--lilac)}
+p{max-width:560px;color:var(--soft);font-size:1.05rem}
+.spark{color:var(--lilac);letter-spacing:.6em;margin:20px 0;font-size:1rem}
+.btn{margin-top:34px;cursor:pointer;border:1px solid rgba(185,168,255,.5);background:var(--glass);color:var(--text);padding:14px 30px;border-radius:50px;font:inherit;letter-spacing:.12em;backdrop-filter:blur(8px);transition:.3s;text-decoration:none}
+.btn:hover{background:rgba(185,168,255,.2);box-shadow:0 0 30px rgba(185,168,255,.35);transform:translateY(-2px)}
+.small{margin-top:26px;font-size:.85rem;opacity:.7}
+.scroll{position:absolute;bottom:26px;font-size:.7rem;letter-spacing:.3em;color:var(--soft);opacity:.7;animation:float 2.4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(8px)}}
+.heart{font-size:2rem;color:#d7a8ff;margin-top:22px;animation:beat 2s infinite}
+@keyframes beat{50%{transform:scale(1.18)}}
+.reveal{opacity:0;transform:translateY(30px);transition:1.1s ease}
+.reveal.show{opacity:1;transform:none}
+#music{position:fixed;top:16px;left:16px;z-index:20;cursor:pointer;border:1px solid rgba(185,168,255,.4);background:rgba(10,14,40,.6);color:var(--text);padding:9px 16px;border-radius:40px;font:inherit;font-size:.8rem;letter-spacing:.08em;backdrop-filter:blur(8px)}
+#ytwrap{position:fixed;width:1px;height:1px;opacity:0;pointer-events:none;overflow:hidden}
+.gallery{columns:3 220px;column-gap:14px;max-width:980px;width:100%;margin-top:30px}
+.gallery figure{break-inside:avoid;margin-bottom:14px;border-radius:16px;overflow:hidden;cursor:pointer;border:1px solid rgba(255,255,255,.1);box-shadow:0 8px 30px rgba(0,0,0,.35);position:relative}
+.gallery img{width:100%;display:block;transition:transform .6s,filter .6s;filter:saturate(.95)}
+.gallery figure:hover img{transform:scale(1.05);filter:saturate(1.15)}
+.gallery figure::after{content:"✦";position:absolute;right:10px;bottom:8px;color:#fff;opacity:0;transition:.3s;text-shadow:0 0 10px #b9a8ff}
+.gallery figure:hover::after{opacity:1}
+.hint{font-size:.85rem;margin-top:8px}
+.sign{font-family:'Cormorant Garamond',serif;margin-top:34px;font-size:1.2rem}
+.sign b{display:block;font-family:'Great Vibes',cursive;font-weight:400;font-size:2.6rem;color:var(--lilac);margin-top:4px}
+.final{font-family:'Great Vibes',cursive;font-size:clamp(2rem,7vw,3.4rem);margin-top:30px;color:#fff;text-shadow:0 0 30px rgba(185,168,255,.5)}
+footer{position:relative;z-index:1;text-align:center;padding:30px;font-size:.7rem;letter-spacing:.25em;color:var(--soft);opacity:.6}
+#lb{position:fixed;inset:0;background:rgba(4,6,20,.94);z-index:50;display:none;align-items:center;justify-content:center;backdrop-filter:blur(6px)}
+#lb.open{display:flex}
+#lb img{max-width:92vw;max-height:88vh;border-radius:12px;box-shadow:0 0 60px rgba(185,168,255,.3)}
+#lb button{position:absolute;background:none;border:none;color:#fff;font-size:2.4rem;cursor:pointer;padding:14px;opacity:.8}
+#lb .x{top:8px;right:14px}#lb .p{left:6px;top:50%}#lb .n{right:6px;top:50%}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+<div class="moon"></div>
+<div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+<button id="music" aria-label="Música">♫ Ligar música</button>
+<div id="ytwrap"><div id="yt"></div></div>
+
+<main>
+<section id="inicio">
+  <div class="eyebrow">✧ Uma pequena surpresa ✧</div>
+  <div class="para">Para</div>
+  <h1>Ruihana Ferreira</h1>
+  <div class="spark">✦</div>
+  <p>Há encontros que chegam de mansinho<br>e deixam uma vontade bonita de descobrir mais.</p>
+  <a class="btn" id="start" href="#pensamento">Descobrir a surpresa ↓</a>
+  <div class="small">Uma página feita com carinho por Isaac.</div>
+  <div class="scroll">DESLIZA PARA DESCOBRIR ⌄</div>
+</section>
+
+<section id="pensamento">
+  <div class="eyebrow reveal">Um pensamento</div>
+  <h2 class="reveal">Nem todas as histórias começam com <em>grandes acontecimentos.</em></h2>
+  <p class="reveal">Às vezes, começam com uma conversa, um sorriso ou aquela curiosidade boa de querer conhecer alguém um pouco melhor. Não sei o que o tempo reserva, mas gostei de te conhecer e quis deixar-te esta pequena surpresa.</p>
+  <div class="heart reveal">♡</div>
+</section>
+
+<section id="galeria">
+  <div class="eyebrow reveal">13 momentos teus</div>
+  <h2 class="reveal">Um céu cheio de <em>estrelas</em></h2>
+  <p class="reveal">Cada fotografia guarda um detalhe teu. Escolhi reuni-las aqui para tornar esta surpresa ainda mais especial.</p>
+  <div class="gallery reveal" id="gal"></div>
+  <p class="hint reveal">Toca numa fotografia para a veres melhor ✦</p>
+</section>
+
+<section id="fim">
+  <div class="spark reveal">✧ · ✦ · ✧</div>
+  <div class="eyebrow reveal">E, para terminar...</div>
+  <h2 class="reveal">Gostava de descobrir <em>o que pode nascer daqui.</em></h2>
+  <p class="reveal">Não quero apressar nada, nem prometer uma história que ainda estamos a começar. Quero apenas ter a oportunidade de te conhecer melhor, partilhar bons momentos e deixar que tudo aconteça naturalmente.</p>
+  <div class="final reveal">Quero conhecer-te melhor ❤️</div>
+  <div class="sign reveal">Com carinho,<b>Isaac Gunza</b></div>
+  <div class="spark reveal">✦</div>
+</section>
+</main>
+<footer>FEITO COM CARINHO ✦ PARA RUIHANA FERREIRA</footer>
+
+<div id="lb"><button class="x" aria-label="Fechar">×</button><button class="p" aria-label="Anterior">‹</button><img alt="Fotografia de Ruihana"><button class="n" aria-label="Seguinte">›</button></div>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script>
+/* ===== Estrelas ===== */
+const cv=document.getElementById('stars'),cx=cv.getContext('2d');let S=[];
+function rs(){cv.width=innerWidth;cv.height=innerHeight;S=Array.from({length:Math.min(220,innerWidth/4)},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:Math.random()*1.5+.3,p:Math.random()*6.28,s:Math.random()*.02+.005}))}
+addEventListener('resize',rs);rs();
+(function loop(){cx.clearRect(0,0,cv.width,cv.height);S.forEach(s=>{s.p+=s.s;cx.globalAlpha=.35+.65*Math.abs(Math.sin(s.p));cx.fillStyle='#fff';cx.beginPath();cx.arc(s.x,s.y,s.r,0,6.283);cx.fill()});requestAnimationFrame(loop)})();
+
+/* ===== Galeria ===== */
+const N=13,imgs=[...Array(N)].map((_,i)=>`fotos/foto-${String(i+1).padStart(2,'0')}.jpeg`);
+const gal=document.getElementById('gal');
+imgs.forEach((src,i)=>{const f=document.createElement('figure'),im=new Image();im.src=src;im.loading='lazy';im.alt='Fotografia '+(i+1)+' de Ruihana';f.appendChild(im);f.onclick=()=>open(i);gal.appendChild(f)});
+const lb=document.getElementById('lb'),li=lb.querySelector('img');let cur=0;
+function open(i){cur=(i+N)%N;li.src=imgs[cur];lb.classList.add('open')}
+lb.querySelector('.x').onclick=()=>lb.classList.remove('open');
+lb.querySelector('.p').onclick=e=>{e.stopPropagation();open(cur-1)};
+lb.querySelector('.n').onclick=e=>{e.stopPropagation();open(cur+1)};
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove('open')};
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')lb.classList.remove('open');if(e.key==='ArrowLeft')open(cur-1);if(e.key==='ArrowRight')open(cur+1)});
+
+/* ===== Revelar ao deslizar ===== */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+/* ===== Música (YouTube): A Thousand Years — Christina Perri ===== */
+const VIDEO_ID='rtOvBOTyX00';
+let player,ready=false,playing=false;const btn=document.getElementById('music');
+function onYouTubeIframeAPIReady(){player=new YT.Player('yt',{height:'1',width:'1',videoId:VIDEO_ID,playerVars:{autoplay:0,controls:0,loop:1,playlist:VIDEO_ID,playsinline:1,rel:0},events:{onReady:()=>{ready=true;player.setVolume(60)},onStateChange:e=>{if(e.data===YT.PlayerState.PLAYING){playing=true;btn.textContent='♫ Pausar música'}else if(e.data===YT.PlayerState.PAUSED){playing=false;btn.textContent='♫ Ligar música'}}}})}
+function toggle(){if(!ready)return;playing?player.pauseVideo():player.playVideo()}
+btn.onclick=toggle;
+document.getElementById('start').addEventListener('click',()=>{if(ready&&!playing)player.playVideo()});
+</script>
+</body>
+</html>
